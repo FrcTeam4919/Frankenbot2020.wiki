@@ -9,6 +9,7 @@ Color Sensor v3 Key Details
 - Two sensing elements: color and proximity
 	- Color measurements consist of Red, Green, Blue, and Alpha (clear) values. Color data best collected within 2cm of the target for best color differentiation
 	- Proximity measurements based on IR reflectance and vary based on lighting conditions and reflectivity of the target. Ideally used to determine if something is in front of the sensor
+
 [REV Robotics Color Sensor Page](http://www.revrobotics.com/rev-31-1557/)
 [GitHub Repository](https://github.com/REVrobotics/Color-Sensor-v3-Examples)
 [API Documentation](http://www.revrobotics.com/content/sw/color-sensor-v3/sdk/docs/javadoc/index.html)
