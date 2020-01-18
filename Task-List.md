@@ -1,4 +1,4 @@
--Get Frankenbot working
+- Get Frankenbot working
  - [ ] Flash Radio
  - [x] Flash Robo RIO
  - [x] Image Robo RIO
