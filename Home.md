@@ -4,7 +4,7 @@ Welcome to the FRC2020 wiki!
 
 Programming Chore List
 - [ ] Make Frankenbot work
-- [ ] Make Color Sensor Code work
+- [x] Make Color Sensor Code work
 	- [ ] Color Sensor positioning control
 	- [ ] Spin for a specific amount of time
 	- [ ] Two spin speeds
