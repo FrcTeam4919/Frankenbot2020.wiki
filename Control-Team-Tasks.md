@@ -12,7 +12,7 @@ need to buy)
 # Operator Console ToDo
  - [X] Manufacture the uprights for button board
  - [X] Manufacture the rails
- - [ ] Manufacture hand holds
+ - [ ] Mount hand holds
  - [ ] Mount for the laptop - velcro straps
  - [ ] Mount for the Joystick using fender washers
  - [X] Attach the rails to plywood bottom
