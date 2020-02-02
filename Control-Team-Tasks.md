@@ -31,4 +31,7 @@ need to buy)
  - [X] Connect PWM and Power on motor controllers
  - [ ] Attach wood with RoboRio underneath like the other piece of wood
 
-
+# Battery Cart
+- [ ] Rewire batteries other than 2 and 4
+- [ ] Redesign/cut boards
+- [ ] 
