@@ -3,7 +3,7 @@ Welcome to the FRC2020 wiki!
 [WPILib Resources](https://docs.wpilib.org/en/latest/)
 
 Programming Chore List
-- [ ] Make Frankenbot work
+- [X] Make Frankenbot work
 - [x] Make Color Sensor Code work
 	- [ ] Color Sensor positioning control
 	- [ ] Spin for a specific amount of time
