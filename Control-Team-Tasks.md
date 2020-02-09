@@ -32,5 +32,5 @@ need to buy)
  - [ ] Attach wood with RoboRio underneath like the other piece of wood
 
 # Battery Cart
-- [ ] Rewire batteries other than 2,4, and 3
+- [ ] Rewire batteries other than 2, 3, and 4 
 - [ ] Redesign/cut boards
