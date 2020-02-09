@@ -3,7 +3,7 @@
 light, 4 motor controllers (drive), Game elements (Motor Controllers),
  - [ ] Pneumatic parts - Tubing, solenoids, air tanks, compressor, and cylinder.
  - [ ] Gather mounting hardware (nuts and bolts)
- - [ ] Create Wiring digram for signals
+ - [ ] Create Wiring diagram for signals
  - [ ] Create pneumatic diagram
  - [ ] Small screws to attach gyro to RoboRio (research size (MXP port), may
 need to buy)
@@ -12,7 +12,7 @@ need to buy)
 # Operator Console ToDo
  - [X] Manufacture the uprights for button board
  - [X] Manufacture the rails
- - [ ] Mount hand holds
+ - [X] Mount hand holds
  - [X] Mount for the laptop - velcro straps
  - [X] Mount for the Joystick using fender washers
  - [X] Attach the rails to plywood bottom
