@@ -13,8 +13,8 @@ need to buy)
  - [X] Manufacture the uprights for button board
  - [X] Manufacture the rails
  - [ ] Mount hand holds
- - [ ] Mount for the laptop - velcro straps
- - [ ] Mount for the Joystick using fender washers
+ - [X] Mount for the laptop - velcro straps
+ - [X] Mount for the Joystick using fender washers
  - [X] Attach the rails to plywood bottom
  - [X] Attach uprights to plywood
  - [X] Drill holes in plexiglass for uprights
