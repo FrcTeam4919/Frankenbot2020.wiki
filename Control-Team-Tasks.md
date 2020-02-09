@@ -34,4 +34,3 @@ need to buy)
 # Battery Cart
 - [ ] Rewire batteries other than 2 and 4
 - [ ] Redesign/cut boards
-- [ ] 
