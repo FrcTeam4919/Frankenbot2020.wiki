@@ -1,10 +1,10 @@
 - Get Frankenbot working
- - [ ] Flash Radio
+ - [X] Flash Radio
  - [x] Flash Robo RIO
  - [x] Image Robo RIO
 
 - Laptops
- - [ ] Update computers
- - [ ] Update VS Code
+ - [X] Update computers
+ - [X] Update VS Code
  - [ ] Update Robo RIO flashing software
  - [ ] Update Driver Station Software
